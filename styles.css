@@ -153,3 +153,24 @@ video {
     margin: 20px auto;
     background-color: #fffdf7;
 }
+
+#analytics-consent {
+    background-color: #ddebd8;
+    border-top: 2px solid #2f6b3c;
+    padding: 16px;
+    text-align: center;
+}
+
+#analytics-consent[hidden] {
+    display: none;
+}
+
+#analytics-consent button {
+    margin: 0 8px 8px;
+}
+
+#analytics-choices {
+    margin: 0 0 0 12px;
+    padding: 5px 10px;
+    font-size: 14px;
+}

@@ -8,6 +8,7 @@
             Cooking Tips | Simple Vegetarian Meals
         </title>
         <link rel="stylesheet" href="styles.css">
+        <script src="analytics.js" defer></script>
     </head>
     <body>
         <header>
@@ -104,13 +105,24 @@
                 <label for="idea">
                     Recipe idea
                 </label>
-                <textarea id="idea" name="idea" rows="4" required>
-                </textarea>
+                <textarea id="idea" name="idea" rows="4" required></textarea>
                 <button type="submit">
                     Submit suggestion
                 </button>
+                <p id="form-status" role="status"></p>
             </form>
+            <section id="privacy" aria-labelledby="privacy-heading">
+                <h3 id="privacy-heading">Privacy</h3>
+                <p>Google Analytics loads only after you choose Allow analytics. It uses cookies and page-view information to help understand visits to this class website. Advertising features are disabled. The recipe form is a demonstration; your name, email, and recipe idea are not submitted, saved, or sent to Analytics.</p>
+                <p>Your analytics choice is stored in this browser. Use Analytics choices in the footer to change it. Declining prevents further analytics collection in this browser. Existing analytics cookies may remain until you clear them in your browser settings.</p>
+                <p>Learn <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>. For questions, email <a href="mailto:ygautom@asu.edu">ygautom@asu.edu</a>.</p>
+            </section>
         </main>
+        <aside id="analytics-consent" aria-label="Analytics preference" hidden>
+            <p>This class website uses optional Google Analytics cookies to understand visits. No analytics loads unless you allow it. <a href="tips.html#privacy">Privacy information</a></p>
+            <button type="button" id="analytics-allow">Allow analytics</button>
+            <button type="button" id="analytics-decline">Decline</button>
+        </aside>
         <footer>
             <p>
                 Contact:
@@ -122,6 +134,7 @@
                 &copy;
                 2026 Simple Vegetarian Meals
             </p>
+            <p><a href="tips.html#privacy">Privacy</a> <button type="button" id="analytics-choices">Analytics choices</button></p>
         </footer>
     </body>
 </html>
